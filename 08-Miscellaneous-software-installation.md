@@ -8,7 +8,7 @@ For geocoder do:
 
 $ sudo pip install geocoder
 
-Install googleplaces: (DIDNT WORK OUT)
+Install googleplaces: 
 
 $ sudo pip install https://github.com/slimkrazy/python-google-places/zipball/master
 
