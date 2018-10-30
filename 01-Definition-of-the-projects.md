@@ -4,7 +4,7 @@ In order to resolve this problem I used the technique called “scraping” with
 
 The scraper generated over 250,000 records of data, one record per each business of all provinces in Ontario. As mentioned, each business address was geolocated, this is obtained the coordinates of its address and then by using Google MAP API for finding out its corresponding postal code. Also, using this API the business score was retrieved.
 
-The scraped data, and the existing demographics data was then uploaded using PGAdmin, a postgresql tool for managing this kind of database.
+The scraped data, and the existing demographics data was then uploaded using PGAdmin, a PostgreSQL tool for managing this kind of database.
 
 The result was, that we have now in a single place (database) where all the data extracted resides, that is in a structured format and can be accessed easily by using SQL statements. Now, a data scientist for instance can access this database and perhaps apply convenient algorithms to respond decision makers questions such as: “What Bank would I need to partner in, for my business to emit a credit card to increase my sales?” or “To which persons I need to target the publicity of my business?” or even “What are the restaurants located in a radius of x Kms from my postal code that have a minimum rating of 3 according to Google Maps?.
 
@@ -14,6 +14,6 @@ The problem was similar to the first project, we wanted to scrape the website da
 
 A third task was accomplished, consisting in obtaining what the nearest weather station is according to a provided postal code. A program that connected directly to the database was then created.
 
-The scraping process got over 9,000,000 records of weather data!. As with the former project, now the conformed database can be queried to help responding questions such as “How much sales floor should I dedicate to open my store at x location>” – question that may translate to “What the weather is like at the location of my business? (location = postal code). A database was created to support the data analysis to assist in answering questions like this one.
+The scraping process got over 9,000,000 records of weather data!. As with the former project, now the conformed database can be queried to help responding questions such as “How much sales floor should I dedicate to open my store at x location ?" – question that may translate to “What the weather is like at the location of my business? (location = postal code). A database was created to support the data analysis to assist in answering questions like this one.
 
 Scraping is a valuable technique to get the data out from websites to leave it in a “ready state” to perform further analysis and support enterprise decision making. Getting the right data ready for being analyzed is the major task of Data Science.
