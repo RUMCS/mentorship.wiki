@@ -40,7 +40,7 @@ We need to add the following lines to the configuration file presented (For inst
 
 c = get_config()
 
-c.NotebookApp.ip = '*'
+c.NotebookApp.ip = '0.0.0.0'
 
 c.NotebookApp.open_browser = False
 
@@ -56,7 +56,7 @@ Now we run the jupyter notebook doing this:
 
 $jupyter-notebook --no-browser --port=5000  Note: this instruction needs to run continuously in order to proceed using jupyter notebook in your browser. Just CTL-X in the VM when is not used anymore.
 
-Enter in the browser: 35.227.126.169:5000 (This is the external IP address:5000).
+Enter in the browser (EXAMPLE): 35.227.126.169:5000 (This is the external IP address:5000). Find out your own external IP!
 
 The Jupyter notebook screen will display, after entering the password, it is ready to be used.
 
