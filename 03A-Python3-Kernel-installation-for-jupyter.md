@@ -12,7 +12,7 @@ $pip3 install -U jupyter
 
 Go to a browser and enter this as the URL:
 
-(Public Compute Machine IP):5000 
+(EXTERNAL IP ADDRESS):5000 
 
 The following screen will show: 
 
