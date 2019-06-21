@@ -1,4 +1,4 @@
-During my mentorship at [SharpestMinds](www.sharpestminds.com) I developed two projects on geolocation, as described below:
+During my mentorship at [SharpestMinds](www.sharpestminds.com) I developed two projects on geolocation, supervised by Dr. [Winston Li](https://www.linkedin.com/in/winstonl/), then Data Science Director of PricewaterhouseCoopers Canada (Toronto), as described below:
 
 Stores Data. Here, let’s consider the website mystore411.com. This site is like "global yellow pages" of all major businesses, it contains data such as, contact information and it is organized by country and by state/province. Our problem is, how to get out this data (for Canada), therefore conforming our own dataset. In addition to extracting this existing data I need to geolocate each business and get its postal code to be able to link it to another existing dataset that contains demographic data. Lastly, store these datasets in a database for easy access.
 
